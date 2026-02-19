@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>angieperezteamo.com</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            color: #ffffff;
+            overflow: hidden;
+        }.container {
+        background: rgba(0, 0, 0, 0.35);
+        padding: 40px;
+        border-radius: 25px;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        max-width: 400px;
+    }
+
+    h1 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+
+    img {
+        width: 100%;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .heart {
+        font-size: 2rem;
+        animation: latido 1.5s infinite;
+    }
+
+    @keyframes latido {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 20px;
+        background-color: #ffffff;
+        color: #ff4d6d;
+        border-radius: 20px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background-color: #ffe3ec;
+    }
+
+    footer {
+        position: absolute;
+        bottom: 10px;
+        font-size: 0.8rem;
+        opacity: 0.8;
+    }
+</style>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Gracias por existir</h1>
+        <p>Estoy agradecido de tenerte y te amo mi china 💖</p><!-- IMPORTANTE: Guarda la foto con el nombre "foto.jpg" en la misma carpeta que este archivo -->
+    <img src="foto.jpg" alt="Nuestra foto juntos">
+
+    <div class="heart">❤️</div>
+
+    <!-- Botón a la canción 24/7, 365 - Elijah Woods -->
+    <a class="btn" target="_blank" 
+       href="https://www.youtube.com/results?search_query=Elijah+Woods+24%2F7%2C+365">
+       Escuchar nuestra canción 🎶
+    </a>
+</div>
+
+<footer>
+    angieperezteamo.com
+</footer>
+
+</body>
+</html>
